@@ -43,7 +43,7 @@
     "rxjs": "^7.5.6",
     "vue": "^2.7.10",
     "vue-class-component": "^7.2.6",
-    "vue-i18n": "^8.27.2",
+    "vue-i18n": "^11.0.0",
     "vue-property-decorator": "^9.1.2",
     "vue-qrcode-reader": "^3.1.0",
     "vue-router": "^3.6.5",
